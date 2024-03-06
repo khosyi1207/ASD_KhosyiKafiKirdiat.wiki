@@ -40,7 +40,7 @@ Output:
 ```
 
 # Runningtime Algoritma 
-     Runtime Algoritma yang paling efisien dalam hal waktu dan ukuran harus dipilih.
+  Runtime Algoritma yang paling efisien dalam hal waktu dan ukuran harus dipilih.
 ## Bagaimana kita bisa mengoptimalkan algoritma pencarian biner?
  Pendekatan Notasi Big O  adalah notasi khusus yang memungkinkan kita menggambarkan seberapa cepat suatu algoritma. Notasi Big-O berguna untuk membandingkan beberapa algoritma. 
 - Contoh: Bob mungkin menulis algoritma yang dijalankan di bulan untuk menghitung pendaratan di bulan. Item yang dicari berjumlah 1.000.000.000 item.
